@@ -33,7 +33,8 @@ generate_report() {
     last -3 | head -n 3
 }
 
-report_name=report_q7.txt
+dt=$(date "+%Y%m%d")
+report_name=report_q7_$dt.txt
 generate_report | tee $report_name
 echo
 echo "This report has been saved to $report_name"
