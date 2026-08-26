@@ -1,0 +1,28 @@
+
+##### List of Logged-in Users with Login Time #####
+debasish tty2         2026-08-16 14:00 (local)
+debasish pts/0        2026-08-16 22:17 (S)
+debasish pts/1        2026-08-16 14:00 (S)
+
+No. of logged in users: 3
+
+User debasishd is logged in currently
+
+##### Last 10 logins #####
+debasish pts/0        S                Sun Aug 16 22:17   still logged in
+debasish pts/1        S                Sun Aug 16 14:00   still logged in
+debasish pts/0        S                Sun Aug 16 14:00 - 14:00  (00:00)
+debasish tty2         local            Sun Aug 16 14:00   still logged in
+reboot   system boot  7.1.8-1-cachyos  Sun Aug 16 13:27   still running
+debasish pts/0        S                Sun Aug 16 11:25 - down   (02:01)
+debasish pts/1        S                Sun Aug 16 11:22 - down   (02:05)
+debasish pts/0        S                Sun Aug 16 11:22 - 11:22  (00:00)
+debasish tty2         local            Sun Aug 16 11:22 - down   (02:05)
+reboot   system boot  7.1.8-1-cachyos  Sun Aug 16 11:21 - 13:27  (02:05)
+
+Number of unique users logged in: 1
+
+##### Recent Logins #####
+debasish pts/0        S                Sun Aug 16 22:17   still logged in
+debasish pts/1        S                Sun Aug 16 14:00   still logged in
+debasish pts/0        S                Sun Aug 16 14:00 - 14:00  (00:00)
