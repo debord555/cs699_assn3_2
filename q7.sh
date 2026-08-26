@@ -33,6 +33,7 @@ generate_report() {
     last -3 | head -n 3
 }
 
-generate_report | tee report_q7.txt
+report_name=report_q7.txt
+generate_report | tee $report_name
 echo
-echo "This report has been saved to report.txt"
+echo "This report has been saved to $report_name"
